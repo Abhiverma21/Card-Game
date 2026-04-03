@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header class="text-center text-5xl py-6">Card Game</header>
+
+    <nav class="flex flex-wrap justify-center items-center gap-6 mb-6 p-4 bg-blue-300">
+      <select id="level" class="bg-white rounded px-3 py-2">
+        <option value="Select Options">Select Option</option>
+        <option value="Low">Low</option>
+        <option value="Med">Med</option>
+        <option value="High">High</option>
+      </select>
+      <div id="score" class="text-lg font-semibold">Score: 0</div>
+      <div id="highscore" class="text-lg font-semibold">HighScore: 0</div>
+            <div id="timer" class="text-lg font-semibold">Timer: 00:00</div>
+
+    </nav>
+
+    <div id="cardContainer" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2 justify-items-center max-w-5xl mx-auto p-2">
+
+    </div>
+    <div id="reset">
+
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
