@@ -68,7 +68,7 @@ function displayCards(finalnumbers) {
     cardDiv.dataset.value = card;
     cardDiv.textContent = "?";
     cardDiv.className =
-      "bg-red-300 w-24 h-24 m-5 flex items-center justify-center text-2xl";
+      "bg-red-300 w-20 h-20 sm:w-24 sm:h-24 flex items-center justify-center text-2xl font-bold rounded-lg shadow-md hover:shadow-lg transition-all duration-200 hover:scale-105 cursor-pointer border-2 border-red-400";
 
     cardDiv.addEventListener("click", () => {
       if (waitingForReset) {
@@ -107,8 +107,8 @@ function match() {
   if (isMatch) {
     score++;
     scoreDisplay.textContent = `Score: ${score}`;
-    card1.classList.replace("bg-red-800", "bg-green-300");
-    card2.classList.replace("bg-red-800", "bg-green-300");
+    card1.classList.replace("bg-red-800", "bg-green-400");
+    card2.classList.replace("bg-red-800", "bg-green-400");
 
     disable();
     if (score === totalpairs) {
@@ -190,7 +190,7 @@ function gettimer() {
 
 let btn = document.createElement("button");
 btn.innerText = "Reset Game";
-btn.className = "border-2 p-2 bg-red-600 mt-[5rem]";
+btn.className = "bg-red-500 hover:bg-red-600 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-200";
 btn.addEventListener("click", () => {
   window.location.reload();
 });

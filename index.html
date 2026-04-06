@@ -3,31 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Memory Card Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
-  <body>
-    <header class="text-center text-5xl py-6">Card Game</header>
+  <body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen font-sans">
+    <header class="text-center text-6xl font-bold py-8 text-indigo-800 drop-shadow-lg">
+      Memory Card Game
+    </header>
 
-    <nav class="flex flex-wrap justify-center items-center gap-6 mb-6 p-4 bg-blue-300">
-      <select id="level" class="bg-white rounded px-3 py-2">
-        <option value="Select Options">Select Option</option>
-        <option value="Low">Low</option>
-        <option value="Med">Med</option>
-        <option value="High">High</option>
-      </select>
-      <div id="score" class="text-lg font-semibold">Score: 0</div>
-      <div id="highscore" class="text-lg font-semibold">HighScore: 0</div>
-            <div id="timer" class="text-lg font-semibold">Timer: 00:00</div>
-
+    <nav class="flex flex-wrap justify-center items-center gap-8 mb-8 p-6 bg-white/80 backdrop-blur-sm rounded-xl shadow-lg mx-4 max-w-4xl mx-auto">
+      <div class="flex items-center gap-2">
+        <label for="level" class="text-lg font-semibold text-gray-700">Difficulty:</label>
+        <select id="level" class="bg-indigo-100 border-2 border-indigo-300 rounded-lg px-4 py-2 text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition">
+          <option value="Select Options">Select Option</option>
+          <option value="Low">Low</option>
+          <option value="Med">Med</option>
+          <option value="High">High</option>
+        </select>
+      </div>
+      <div id="score" class="text-xl font-bold text-green-600 bg-green-100 px-4 py-2 rounded-lg">Score: 0</div>
+      <div id="highscore" class="text-xl font-bold text-purple-600 bg-purple-100 px-4 py-2 rounded-lg">Best Time: --</div>
+      <div id="timer" class="text-xl font-bold text-red-600 bg-red-100 px-4 py-2 rounded-lg">Timer: 00:00</div>
     </nav>
 
-    <div id="cardContainer" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2 justify-items-center max-w-5xl mx-auto p-2">
-
+    <div id="cardContainer" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4 justify-items-center max-w-6xl mx-auto p-4">
     </div>
-    <div id="reset">
 
+    <div id="reset" class="text-center mt-8">
     </div>
+
     <script src="./script.js"></script>
   </body>
 </html>
